@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 19,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Category rules, tab order, icons and conditional display ship today.',
-        'pl' => 'Reguły kategorii, kolejność, ikony i warunkowe wyświetlanie są wdrożone.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Category rules', 'desc' => 'Show a global tab only on products in selected categories.'],
