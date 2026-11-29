@@ -23,24 +23,24 @@ return [
     ],
     'features'   => [
         [
-            'en' => ['title' => 'Category rules', 'desc' => 'Show a global tab only on products in selected categories (shipped).'],
-            'pl' => ['title' => 'Reguły kategorii', 'desc' => 'Pokaż globalną zakładkę tylko na produktach z wybranych kategorii (wdrożone).'],
+            'en' => ['title' => 'Category rules', 'desc' => 'Show a global tab only on products in selected categories.'],
+            'pl' => ['title' => 'Reguły kategorii', 'desc' => 'Pokaż globalną zakładkę tylko na produktach z wybranych kategorii.'],
         ],
         [
-            'en' => ['title' => 'Tab ordering', 'desc' => 'Set a numeric sort order for global tabs on the product page (shipped).'],
-            'pl' => ['title' => 'Kolejność zakładek', 'desc' => 'Ustaw numeryczną kolejność globalnych zakładek na karcie produktu (wdrożone).'],
+            'en' => ['title' => 'Tab ordering', 'desc' => 'Set a numeric sort order for global tabs on the product page.'],
+            'pl' => ['title' => 'Kolejność zakładek', 'desc' => 'Ustaw numeryczną kolejność globalnych zakładek na karcie produktu.'],
         ],
         [
-            'en' => ['title' => 'Tab icons', 'desc' => 'Add a dashicon or emoji to each tab label (shipped).'],
-            'pl' => ['title' => 'Ikony zakładek', 'desc' => 'Dodaj dashicon lub emoji do etykiety zakładki (wdrożone).'],
+            'en' => ['title' => 'Tab icons', 'desc' => 'Add a dashicon or emoji to each tab label.'],
+            'pl' => ['title' => 'Ikony zakładek', 'desc' => 'Dodaj dashicon lub emoji do etykiety zakładki.'],
         ],
         [
-            'en' => ['title' => 'Conditional display', 'desc' => 'Show or hide tabs by stock status or user role (shipped).'],
-            'pl' => ['title' => 'Warunkowe wyświetlanie', 'desc' => 'Pokaż lub ukryj zakładki według stanu magazynowego lub roli (wdrożone).'],
+            'en' => ['title' => 'Conditional display', 'desc' => 'Show or hide tabs by stock status or user role.'],
+            'pl' => ['title' => 'Warunkowe wyświetlanie', 'desc' => 'Pokaż lub ukryj zakładki według stanu magazynowego lub roli.'],
         ],
         [
             'en' => ['title' => 'Per-product tabs', 'desc' => 'Own content for a global tab on one product, tabs for one product only and a Documents tab with files from the media library (classic product editor).'],
-            'pl' => ['title' => 'Zakładki per produkt', 'desc' => 'Własna treść zakładki globalnej na jednym produkcie, zakładki tylko dla jednego produktu i zakładka Dokumenty z plikami z biblioteki mediów (klasyczny edytor produktu).'],
+            'pl' => ['title' => 'Zakładki dla produktu', 'desc' => 'Własna treść zakładki globalnej na jednym produkcie, zakładki tylko dla jednego produktu i zakładka Dokumenty z plikami z biblioteki mediów (klasyczny edytor produktu).'],
         ],
     ],
 ];
