@@ -1,6 +1,6 @@
 === Tabvera - Product Tabs for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, product tabs, custom tabs, product page, tabs
+Tags: product tabs, woocommerce product tabs, woocommerce custom tabs, woocommerce tabs, custom tabs
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
