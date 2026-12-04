@@ -111,6 +111,12 @@ Tabvera does not connect to any external services. It makes no remote API calls,
 
 Tabvera is fully translatable and ships the `tabvera.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Tabvera stores only its tab settings in your WordPress database; it collects no visitor data, sets no cookies and sends nothing off-site.
+
+Full details: [plogins.com/tabvera/privacy/](https://plogins.com/tabvera/privacy/)
+
 == Changelog ==
 
 = 1.2.6 =

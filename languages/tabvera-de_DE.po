@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tabby - Custom Product Tabs for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tabvera\n"
-"POT-Creation-Date: 2026-11-18T06:30:05+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:49:55+00:00\n"
 "PO-Revision-Date: 2026-06-16T20:23:22+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: German <de@li.org>\n"
@@ -204,8 +204,7 @@ msgstr ""
 "Respondo ist aktiv. Produkt-FAQs erscheinen in einer barrierefreien "
 "Akkordeon-Registerkarte neben deinen eigenen Registerkarten."
 
-#. translators: %s: partner plugin name, linked to its search on the Add
-#. Plugins screen.
+#. translators: %s: partner plugin name, linked to its search on the Add Plugins screen.
 #: src/Admin/Settings.php:225
 #, php-format
 msgid ""
@@ -283,6 +282,12 @@ msgid ""
 "Tabvera - Product Tabs for WooCommerce requires WooCommerce to be active."
 msgstr ""
 "Tabvera - Produkt-Tabs für WooCommerce benötigt ein aktives WooCommerce."
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:438
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid ""
 #~ "Define tabs once and they appear on all single product pages, after the "
