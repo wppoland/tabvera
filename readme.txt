@@ -4,7 +4,7 @@ Tags: product tabs, woocommerce product tabs, woocommerce custom tabs, woocommer
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.2.6
+Stable tag: 1.2.7
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -118,6 +118,9 @@ Tabvera stores only its tab settings in your WordPress database; it collects no 
 Full details: [plogins.com/tabvera/privacy/](https://plogins.com/tabvera/privacy/)
 
 == Changelog ==
+
+= 1.2.7 =
+* Privacy notice: readme privacy section and a pointer in the WordPress privacy policy guide.
 
 = 1.2.6 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
